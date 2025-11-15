@@ -1,0 +1,32 @@
+{
+  "id": "bcda3e07-9976-4387-af82-98ab300d2fe2",
+  "name": "Lab 01 - Custom Table",
+  "publisher": "Utkarsh Srivastava",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+"application": "25.2.29365.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 99999
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "14.3",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
